@@ -1,0 +1,1 @@
+[MIT Licence](https://github.com/immbrioclarosp/dedicante/blob/master/LICENSE.md)
